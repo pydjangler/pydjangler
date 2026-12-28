@@ -6,7 +6,7 @@
 - 🎓 ITMO University (Faculty of Information Technologies & Programming)
 - 🏆 Codeforces Expert rank
 - 🤓 Spectral Tech HFT graduate
-- 👨‍💻 Java & .NET enjoyer (I love them definitely most of all)
+- 👨‍💻 Java & .NET enjoyer
 
 &nbsp;
 
