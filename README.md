@@ -6,7 +6,7 @@
 - 🎓 ITMO University (Faculty of Information Technologies & Programming)
 - 🏆 Codeforces Expert rank
 - 🤓 Spectral Tech HFT graduate
-- 👨‍💻 Java & .NET enjoyer
+- 👨‍💻 Site Reliability Engineer. ex. Java Software Engineer
 
 &nbsp;
 
